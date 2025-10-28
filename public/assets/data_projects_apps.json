@@ -1,0 +1,9 @@
+[
+    {
+        "title": "Assembly",
+        "imageUrl": "assembly",
+        "linkUrl": "https://mcsgdigital.github.io/react-game-assembly/",
+        "size": [500, 800],
+        "description": "A hangman-style word guessing game built with React.js, featuring dynamic word selection and real-time feedback."
+    }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "title": "Jeep",
+        "imageUrl": "jeep/thumb.jpg",
+        "linkUrl": "jeep"
+    },
+    {
+        "title": "Nikon",
+        "imageUrl": "nikon/thumb.jpg",
+        "linkUrl": "nikon"
+    }
+]
