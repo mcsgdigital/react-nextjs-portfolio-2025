@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build" # Build command to generate the static site
+  publish = "out" # Directory where the static files are generated
+
+[functions]
+  directory = "netlify/functions" # Optional: Directory for Netlify serverless functions
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
